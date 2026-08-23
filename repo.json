@@ -1,0 +1,8 @@
+{
+  "name": "DiziPal1577",
+  "description": "DiziPal1577 CloudStream eklentisi",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/OWNER/DiziPal1577-CloudStream/builds/plugins.json"
+  ]
+}
